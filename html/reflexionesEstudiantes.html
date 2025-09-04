@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflexiones Estudiantes</title>
+    <link rel="stylesheet" href="../css/basico.css">
+    <link rel="stylesheet" href="../css/registro.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="consejosEticos.html">Consejos Éticos</a>
+            <a href="casosDeEstudio.html">Casos de Estudio</a>
+            <a href="reflexionesEstudiantes.html">Reflexiones Estudiantes</a>
+            <a href="recursosEnlaces.html">Recursos y Enlaces</a>
+        </nav>
+    </header>
+
+    <div class="main">
+        <form id="formEstudiante">
+        <h1> Registro de usuario</h1>
+        <br>
+        <label for="nombre">NOMBRE COMPLETO</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Ingrese su nombre">
+        <br>
+        <label for="correo"> CORREO </label>
+        <input type="text" id="correo" name="correo" required placeholder="aaaaa123@gmail.com">
+        <label for="correo2"> CONFIRMAR CORREO </label>
+        <input type="text" id="correo2" name="correo2" required placeholder="aaaaa123@gmail.com">
+        <br>
+        <br>
+        <div class="password-container">
+            <label for="pass"> CONTRASEÑA </label>
+            <input type="password" id="pass" name="pass" required placeholder="Ingresa tu contraseña">
+            <span class="toggle-password" onclick="togglePassword()">👁️</span>
+        </div>
+        <div class="Confirm-password-container"></div>
+            <label for="pass2"> CONFIRMAR CONTRASEÑA </label>
+            <input type="password" id="pass2" name="pass2" required placeholder="Ingresa tu contraseña">
+            <span class="toggle-password2" onclick="togglePassword2()">👁️</span>
+        </div>
+        <br>
+        <br>
+        <label for="fono"> TELEFONO </label>
+        <input type="text" id="fono" name="fono" required placeholder="+569 6523 6522">
+
+        <button type="submit"> Registrar </button>
+        <button type="borrar"> Borrar datos </button>
+    </form>
+    </div>
+
+</body>
+<script src="../js/reflexiones.js"></script>
+<script src="../js/pass1.js"></script>
+
+</html>
